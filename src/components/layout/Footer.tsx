@@ -14,7 +14,7 @@ export function Footer() {
             <span className="flex h-10 w-10 items-center justify-center rounded-md bg-primary text-primary-foreground font-bold">
               S
             </span>
-            <span className="text-white text-lg font-bold">Samkir Global</span>
+            <span className="text-white text-lg font-bold">Samrik Solutions</span>
           </Link>
           <p className="text-sm leading-relaxed max-w-sm">
             An international BPO partner delivering customer experience, healthcare,

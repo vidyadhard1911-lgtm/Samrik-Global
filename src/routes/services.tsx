@@ -8,9 +8,9 @@ import { SERVICES } from "@/constants/site";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services | Samkir Global BPO Solutions" },
-      { name: "description", content: "Explore Samkir Global's full BPO portfolio — customer support, healthcare RCM, finance & accounting, IT helpdesk, data and back-office services." },
-      { property: "og:title", content: "Services — Samkir Global" },
+      { title: "Services | Samrik Solutions" },
+      { name: "description", content: "Explore Samrik Solutions' full BPO portfolio — customer support, healthcare RCM, finance & accounting, IT helpdesk, data and back-office services." },
+      { property: "og:title", content: "Services — Samrik Solutions" },
       { property: "og:description", content: "End-to-end BPO services across customer experience, healthcare, finance and back office." },
       { property: "og:url", content: "/services" },
     ],
@@ -77,7 +77,7 @@ function ServicesPage() {
       <section className="py-20 bg-surface">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Why Outsource to Samkir Global"
+            eyebrow="Why Outsource to Samrik Solutions"
             title="The operational advantages our clients gain"
           />
           <div className="mt-10 grid gap-3 sm:grid-cols-2 max-w-3xl mx-auto">

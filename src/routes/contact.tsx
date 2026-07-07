@@ -16,9 +16,9 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Us | Samkir Global Company" },
-      { name: "description", content: "Get in touch with Samkir Global Company. Request a quote for BPO and outsourcing services — we respond within 48 hours." },
-      { property: "og:title", content: "Contact Samkir Global" },
+      { title: "Contact Us | Samrik Solutions" },
+      { name: "description", content: "Get in touch with Samrik Solutions. Request a quote for BPO and outsourcing services — we respond within 48 hours." },
+      { property: "og:title", content: "Contact Samrik Solutions" },
       { property: "og:description", content: "Request a quote or talk to an outsourcing expert today." },
       { property: "og:url", content: "/contact" },
     ],
@@ -109,7 +109,7 @@ function ContactPage() {
 
             <div className="rounded-xl overflow-hidden border border-border bg-white">
               <iframe
-                title="Samkir Global office location"
+                title="Samrik Solutions office location"
                 src="https://www.google.com/maps?q=Hyderabad,Telangana,India&output=embed"
                 width="100%"
                 height="220"

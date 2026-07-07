@@ -8,9 +8,9 @@ import aboutImg from "@/assets/about-team.jpg";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Us | Samkir Global Company" },
-      { name: "description", content: "Learn about Samkir Global Company — our mission, vision, values, leadership and global footprint as an international BPO partner." },
-      { property: "og:title", content: "About Samkir Global Company" },
+      { title: "About Us | Samrik Solutions" },
+      { name: "description", content: "Learn about Samrik Solutions — our mission, vision, values, leadership and global footprint as an international BPO partner." },
+      { property: "og:title", content: "About Samrik Solutions" },
       { property: "og:description", content: "Our story, mission and global footprint as an international BPO partner." },
       { property: "og:url", content: "/about" },
     ],
@@ -41,7 +41,7 @@ function AboutPage() {
         <div className="container-page py-16 md:py-24 grid gap-12 lg:grid-cols-2 items-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
             <span className="inline-flex items-center rounded-full bg-accent px-3 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
-              About Samkir Global
+              About Samrik Solutions
             </span>
             <h1 className="mt-4 text-4xl md:text-5xl font-bold text-ink leading-tight">
               We run the operations <span className="text-gradient-primary">global enterprises depend on.</span>
@@ -57,7 +57,7 @@ function AboutPage() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.15 }}
             src={aboutImg}
-            alt="Samkir Global leadership and operations team"
+            alt="Samrik Solutions leadership and operations team"
             width={1400}
             height={1000}
             loading="lazy"
@@ -115,7 +115,7 @@ function AboutPage() {
       {/* Timeline */}
       <section className="py-20 md:py-24">
         <div className="container-page">
-          <SectionHeading eyebrow="Our Journey" title="Milestones that shaped Samkir Global" />
+          <SectionHeading eyebrow="Our Journey" title="Milestones that shaped Samrik Solutions" />
           <div className="relative mt-14 max-w-3xl mx-auto">
             <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-border" aria-hidden />
             <ul className="space-y-10">

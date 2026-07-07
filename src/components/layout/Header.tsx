@@ -36,7 +36,7 @@ export function Header() {
             S
           </span>
           <span className="flex flex-col leading-tight">
-            <span className="text-[15px] font-bold text-ink">Samkir Global</span>
+            <span className="text-[15px] font-bold text-neutral-900">Samrik Solutions</span>
             <span className="text-[10px] uppercase tracking-[0.18em] text-ink-muted">BPO Solutions</span>
           </span>
         </Link>

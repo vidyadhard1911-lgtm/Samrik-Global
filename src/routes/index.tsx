@@ -44,7 +44,7 @@ const PROCESS = [
 ];
 
 const TESTIMONIALS = [
-  { quote: "Samkir scaled our patient support operation from 30 to 220 agents in 90 days without missing a single SLA.", author: "VP of Operations", company: "US Healthcare Network" },
+  { quote: "Samrik Solutions scaled our patient support operation from 30 to 220 agents in 90 days without missing a single SLA.", author: "VP of Operations", company: "US Healthcare Network" },
   { quote: "Their finance & accounting team feels like an extension of ours. CSAT is the highest we've ever measured.", author: "CFO", company: "European Retail Group" },
   { quote: "AI-driven QA and real-time analytics changed how we run our contact center. A truly modern BPO partner.", author: "Director of CX", company: "Global SaaS Company" },
 ];
@@ -109,7 +109,7 @@ function HomePage() {
             <div className="absolute -inset-4 bg-gradient-to-br from-primary/20 to-transparent rounded-3xl blur-2xl" aria-hidden />
             <img
               src={heroImg}
-              alt="Samkir Global contact center team supporting enterprise clients"
+              alt="Samrik Solutions contact center team supporting enterprise clients"
               width={1600}
               height={1100}
               className="relative rounded-2xl shadow-2xl ring-1 ring-black/5 object-cover w-full aspect-[4/3]"
@@ -146,7 +146,7 @@ function HomePage() {
       <section className="py-20 md:py-28">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Why Samkir Global"
+            eyebrow="Why Samrik Solutions"
             title="A modern BPO partner, built for outcomes"
             description="We combine deep operational expertise with AI, automation and global delivery to move the metrics that matter."
           />
