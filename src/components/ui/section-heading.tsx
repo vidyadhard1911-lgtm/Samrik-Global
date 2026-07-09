@@ -7,6 +7,7 @@ type Props = {
   description?: string;
   align?: "left" | "center";
   className?: string;
+  id?: string;
 };
 
 export function SectionHeading({ eyebrow, title, description, align = "center", className }: Props) {

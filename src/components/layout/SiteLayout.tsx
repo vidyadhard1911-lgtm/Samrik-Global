@@ -15,7 +15,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       {/* Floating actions */}
       <div className="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
         <a
-          href={`https://wa.me/919878554856`}
+          href={`https://wa.me/919392207839`}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Chat on WhatsApp"

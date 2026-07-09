@@ -8,13 +8,17 @@ import { INDUSTRIES } from "@/constants/site";
 export const Route = createFileRoute("/industries")({
   head: () => ({
     meta: [
-      { title: "Industries We Serve | Samrik Solutions" },
-      { name: "description", content: "Specialized BPO solutions for healthcare, retail, banking, insurance, telecom, education, travel, logistics, ecommerce and manufacturing." },
-      { property: "og:title", content: "Industries — Samrik Solutions" },
-      { property: "og:description", content: "Domain-trained BPO teams across 10+ industries." },
-      { property: "og:url", content: "/industries" },
+      { title: "Industries We Serve | Samrik Solutions — Healthcare, Banking, Retail & More" },
+      { name: "description", content: "Specialized BPO solutions for healthcare, retail, banking, insurance, telecom, education, travel, logistics, ecommerce and manufacturing — domain-trained teams ready to deploy." },
+      { property: "og:title", content: "Industries We Serve — Samrik Solutions" },
+      { property: "og:description", content: "Domain-trained BPO teams across 10+ industries — healthcare, retail, banking, insurance, telecom and more." },
+      { property: "og:url", content: "https://samrik.co.in/industries" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Industries We Serve — Samrik Solutions" },
+      { name: "twitter:description", content: "Pre-trained BPO teams across healthcare, banking, retail, telecom and more. Domain expertise from day one." },
     ],
-    links: [{ rel: "canonical", href: "/industries" }],
+    links: [{ rel: "canonical", href: "https://samrik.co.in/industries" }],
   }),
   component: IndustriesPage,
 });

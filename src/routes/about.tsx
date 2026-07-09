@@ -8,13 +8,17 @@ import aboutImg from "@/assets/about-team.jpg";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Us | Samrik Solutions" },
-      { name: "description", content: "Learn about Samrik Solutions — our mission, vision, values, leadership and global footprint as an international BPO partner." },
-      { property: "og:title", content: "About Samrik Solutions" },
-      { property: "og:description", content: "Our story, mission and global footprint as an international BPO partner." },
-      { property: "og:url", content: "/about" },
+      { title: "About Us | Samrik Solutions — Global BPO Partner Since 2015" },
+      { name: "description", content: "Learn about Samrik Solutions — our mission, vision, values and global footprint as an international BPO partner delivering CX, healthcare, finance and back-office outsourcing from Hyderabad." },
+      { property: "og:title", content: "About Samrik Solutions | Global BPO Partner" },
+      { property: "og:description", content: "Our story, mission and global footprint as an international BPO partner since 2015." },
+      { property: "og:url", content: "https://samrik.co.in/about" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "About Samrik Solutions" },
+      { name: "twitter:description", content: "From a 40-seat contact center in Hyderabad to 12,000+ professionals globally — learn our story." },
     ],
-    links: [{ rel: "canonical", href: "/about" }],
+    links: [{ rel: "canonical", href: "https://samrik.co.in/about" }],
   }),
   component: AboutPage,
 });
@@ -57,10 +61,10 @@ function AboutPage() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.15 }}
             src={aboutImg}
-            alt="Samrik Solutions leadership and operations team"
+            alt="Samrik Solutions leadership and operations team collaborating at the Hyderabad delivery centre"
             width={1400}
             height={1000}
-            loading="lazy"
+            loading="eager"
             className="rounded-2xl shadow-xl ring-1 ring-black/5 object-cover aspect-[4/3]"
           />
         </div>
@@ -73,7 +77,7 @@ function AboutPage() {
             { label: "Mission", title: "Make world-class operations accessible to every enterprise.", text: "We combine talent, technology and global delivery to give our clients an unfair operational advantage." },
             { label: "Vision", title: "Be the most trusted BPO partner of the AI era.", text: "We're building the operating system for human + AI service operations — secure, measurable and scalable." },
           ].map((b, i) => (
-            <motion.div
+            <motion.article
               key={b.label}
               initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -84,7 +88,7 @@ function AboutPage() {
               <div className="text-xs font-bold uppercase tracking-wider text-primary">{b.label}</div>
               <h2 className="mt-2 text-2xl font-bold text-ink">{b.title}</h2>
               <p className="mt-3 text-ink-muted leading-relaxed">{b.text}</p>
-            </motion.div>
+            </motion.article>
           ))}
         </div>
       </section>
@@ -95,7 +99,7 @@ function AboutPage() {
           <SectionHeading eyebrow="Our Values" title="The principles behind every engagement" />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4 mt-12">
             {VALUES.map((v, i) => (
-              <motion.div
+              <motion.article
                 key={v.title}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -103,10 +107,10 @@ function AboutPage() {
                 transition={{ duration: 0.4, delay: i * 0.08 }}
                 className="rounded-xl bg-white p-6 border border-border"
               >
-                <HiOutlineCheckCircle className="h-7 w-7 text-primary" />
+                <HiOutlineCheckCircle className="h-7 w-7 text-primary" aria-hidden="true" />
                 <h3 className="mt-4 font-bold text-ink">{v.title}</h3>
                 <p className="mt-2 text-sm text-ink-muted leading-relaxed">{v.text}</p>
-              </motion.div>
+              </motion.article>
             ))}
           </div>
         </div>
@@ -130,7 +134,7 @@ function AboutPage() {
                 >
                   <div className="absolute left-4 md:left-1/2 -translate-x-1/2 mt-1.5 h-3 w-3 rounded-full bg-primary ring-4 ring-accent" />
                   <div className={`pl-12 md:pl-0 ${i % 2 === 0 ? "md:text-right md:pr-10" : "md:pl-10"}`}>
-                    <div className="text-primary font-bold">{t.year}</div>
+                    <time className="text-primary font-bold" dateTime={t.year}>{t.year}</time>
                     <h3 className="text-lg font-bold text-ink">{t.title}</h3>
                     <p className="text-sm text-ink-muted mt-1">{t.text}</p>
                   </div>

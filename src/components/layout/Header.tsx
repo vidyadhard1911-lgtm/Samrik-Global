@@ -35,10 +35,7 @@ export function Header() {
           <span className="flex h-9 w-9 items-center justify-center rounded-md bg-primary text-primary-foreground font-bold text-sm shadow-[var(--shadow-elegant)] transition-transform group-hover:scale-105">
             S
           </span>
-          <span className="flex flex-col leading-tight">
-            <span className="text-[15px] font-bold text-neutral-900">Samrik Solutions</span>
-            <span className="text-[10px] uppercase tracking-[0.18em] text-ink-muted">BPO Solutions</span>
-          </span>
+          <span className="text-[15px] font-bold text-neutral-900">Samrik Solutions</span>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-1">

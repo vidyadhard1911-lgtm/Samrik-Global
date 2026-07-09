@@ -1,2 +1,8 @@
+# robots.txt — samrik.co.in
+# Generated for Samrik Solutions
+
 User-agent: *
 Allow: /
+
+# Sitemap location
+Sitemap: https://samrik.co.in/sitemap.xml

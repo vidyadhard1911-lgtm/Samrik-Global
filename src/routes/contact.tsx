@@ -16,13 +16,17 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Us | Samrik Solutions" },
-      { name: "description", content: "Get in touch with Samrik Solutions. Request a quote for BPO and outsourcing services — we respond within 48 hours." },
-      { property: "og:title", content: "Contact Samrik Solutions" },
-      { property: "og:description", content: "Request a quote or talk to an outsourcing expert today." },
-      { property: "og:url", content: "/contact" },
+      { title: "Contact Us | Samrik Solutions — BPO & Outsourcing Partner" },
+      { name: "description", content: "Get in touch with Samrik Solutions. Request a quote for BPO and outsourcing services in Hyderabad, India — we respond within 48 hours." },
+      { property: "og:title", content: "Contact Samrik Solutions | Request a BPO Quote" },
+      { property: "og:description", content: "Request a quote or talk to an outsourcing expert today. We respond within 48 business hours." },
+      { property: "og:url", content: "https://samrik.co.in/contact" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Contact Samrik Solutions" },
+      { name: "twitter:description", content: "Get in touch with our BPO experts. Request a tailored outsourcing proposal in 48 hours." },
     ],
-    links: [{ rel: "canonical", href: "/contact" }],
+    links: [{ rel: "canonical", href: "https://samrik.co.in/contact" }],
   }),
   component: ContactPage,
 });
@@ -108,15 +112,17 @@ function ContactPage() {
             ))}
 
             <div className="rounded-xl overflow-hidden border border-border bg-white">
-              <iframe
-                title="Samrik Solutions office location"
-                src="https://www.google.com/maps?q=Hyderabad,Telangana,India&output=embed"
-                width="100%"
-                height="220"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                className="block w-full"
-              />
+              <div
+                className="w-full h-[220px] bg-surface flex flex-col items-center justify-center gap-2 text-ink-muted select-none"
+                aria-label="Samrik Solutions office location — Hyderabad, Telangana, India"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" className="h-10 w-10 text-primary/40" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+                <p className="text-sm font-medium text-ink">Hyderabad, Telangana, India</p>
+                <p className="text-xs text-ink-muted">📍 Our delivery centre location</p>
+              </div>
             </div>
           </div>
 

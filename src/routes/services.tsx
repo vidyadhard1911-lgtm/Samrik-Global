@@ -8,13 +8,17 @@ import { SERVICES } from "@/constants/site";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services | Samrik Solutions" },
-      { name: "description", content: "Explore Samrik Solutions' full BPO portfolio — customer support, healthcare RCM, finance & accounting, IT helpdesk, data and back-office services." },
-      { property: "og:title", content: "Services — Samrik Solutions" },
-      { property: "og:description", content: "End-to-end BPO services across customer experience, healthcare, finance and back office." },
-      { property: "og:url", content: "/services" },
+      { title: "BPO Services | Samrik Solutions — Customer Support, Healthcare, Finance & More" },
+      { name: "description", content: "Explore Samrik Solutions' full BPO portfolio — customer support, healthcare RCM, finance & accounting, IT helpdesk, data entry and back-office outsourcing for global enterprises." },
+      { property: "og:title", content: "BPO Services — Samrik Solutions" },
+      { property: "og:description", content: "End-to-end BPO services across customer experience, healthcare, finance and back office — one accountable partner." },
+      { property: "og:url", content: "https://samrik.co.in/services" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "BPO Services — Samrik Solutions" },
+      { name: "twitter:description", content: "One partner. Every BPO capability. Customer support, healthcare, finance, IT helpdesk and more." },
     ],
-    links: [{ rel: "canonical", href: "/services" }],
+    links: [{ rel: "canonical", href: "https://samrik.co.in/services" }],
   }),
   component: ServicesPage,
 });

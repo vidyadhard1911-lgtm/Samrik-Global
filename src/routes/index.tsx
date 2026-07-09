@@ -18,13 +18,17 @@ import globalImg from "@/assets/global-network.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: `${COMPANY.name} | Global BPO & Outsourcing Services` },
+      { title: `${COMPANY.name} | Global BPO & Outsourcing Services from Hyderabad, India` },
       { name: "description", content: COMPANY.description },
-      { property: "og:title", content: `${COMPANY.name} | Global BPO Solutions` },
+      { property: "og:title", content: `${COMPANY.name} | Global BPO & Outsourcing Solutions` },
       { property: "og:description", content: COMPANY.description },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://samrik.co.in/" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: `${COMPANY.name} | Global BPO Solutions` },
+      { name: "twitter:description", content: COMPANY.description },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://samrik.co.in/" }],
   }),
   component: HomePage,
 });
@@ -114,18 +118,17 @@ function HomePage() {
               height={1100}
               className="relative rounded-2xl shadow-2xl ring-1 ring-black/5 object-cover w-full aspect-[4/3]"
             />
-            <div className="absolute -bottom-6 -left-6 hidden md:block bg-white rounded-xl shadow-xl p-4 ring-1 ring-black/5">
+            <aside className="absolute -bottom-6 -left-6 hidden md:block bg-white rounded-xl shadow-xl p-4 ring-1 ring-black/5" aria-label="Customer satisfaction score: 96.4%, above industry average">
               <div className="text-xs text-ink-muted uppercase tracking-wider">CSAT</div>
               <div className="text-2xl font-bold text-ink">96.4%</div>
               <div className="text-xs text-primary font-semibold">↑ vs industry avg</div>
-            </div>
+            </aside>
           </motion.div>
         </div>
       </section>
 
-      {/* Stats */}
-      <section className="border-y border-border bg-white">
-        <div className="container-page py-10 grid grid-cols-2 md:grid-cols-4 gap-8">
+      <section aria-label="Key performance metrics" className="border-y border-border bg-white">
+        <dl className="container-page py-10 grid grid-cols-2 md:grid-cols-4 gap-8">
           {STATS.map((s, i) => (
             <motion.div
               key={s.label}
@@ -135,24 +138,25 @@ function HomePage() {
               transition={{ duration: 0.4, delay: i * 0.08 }}
               className="text-center"
             >
-              <div className="text-3xl md:text-4xl font-bold text-gradient-primary">{s.value}</div>
-              <div className="text-sm text-ink-muted mt-1">{s.label}</div>
+              <dd className="text-3xl md:text-4xl font-bold text-gradient-primary">{s.value}</dd>
+              <dt className="text-sm text-ink-muted mt-1">{s.label}</dt>
             </motion.div>
           ))}
-        </div>
+        </dl>
       </section>
 
       {/* Why */}
-      <section className="py-20 md:py-28">
+      <section aria-labelledby="why-heading" className="py-20 md:py-28">
         <div className="container-page">
           <SectionHeading
+            id="why-heading"
             eyebrow="Why Samrik Solutions"
             title="A modern BPO partner, built for outcomes"
             description="We combine deep operational expertise with AI, automation and global delivery to move the metrics that matter."
           />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4 mt-12">
             {WHY.map((w, i) => (
-              <motion.div
+              <motion.article
                 key={w.title}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -160,28 +164,29 @@ function HomePage() {
                 transition={{ duration: 0.45, delay: i * 0.07 }}
                 className="group relative rounded-xl border border-border bg-white p-6 hover:border-primary/40 hover:shadow-[var(--shadow-elegant)] transition-all"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-accent text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
+                <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-accent text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors" aria-hidden="true">
                   <w.icon className="h-5 w-5" />
                 </div>
                 <h3 className="mt-5 text-lg font-bold text-ink">{w.title}</h3>
                 <p className="mt-2 text-sm text-ink-muted leading-relaxed">{w.text}</p>
-              </motion.div>
+              </motion.article>
             ))}
           </div>
         </div>
       </section>
 
       {/* Services */}
-      <section className="py-20 md:py-28 bg-surface">
+      <section aria-labelledby="services-heading" className="py-20 md:py-28 bg-surface">
         <div className="container-page">
           <SectionHeading
+            id="services-heading"
             eyebrow="Our Services"
             title="End-to-end outsourcing capabilities"
             description="From contact center to healthcare RCM and finance operations — one accountable partner."
           />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 mt-12">
             {SERVICES.slice(0, 9).map((s, i) => (
-              <motion.div
+              <motion.article
                 key={s.slug}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -189,7 +194,7 @@ function HomePage() {
                 transition={{ duration: 0.4, delay: (i % 3) * 0.08 }}
                 className="group relative rounded-xl bg-white p-6 border border-border hover:-translate-y-1 hover:shadow-[var(--shadow-elegant)] transition-all"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-gradient-to-br from-primary to-[#0a4ea0] text-white">
+                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-gradient-to-br from-primary to-[#0a4ea0] text-white" aria-hidden="true">
                   <s.icon className="h-6 w-6" />
                 </div>
                 <h3 className="mt-5 text-lg font-bold text-ink">{s.title}</h3>
@@ -197,10 +202,11 @@ function HomePage() {
                 <Link
                   to="/services"
                   className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary opacity-0 group-hover:opacity-100 transition-opacity"
+                  aria-label={`Learn more about ${s.title}`}
                 >
                   Learn more <HiOutlineArrowRight className="h-3.5 w-3.5" />
                 </Link>
-              </motion.div>
+              </motion.article>
             ))}
           </div>
           <div className="mt-10 text-center">
@@ -215,37 +221,39 @@ function HomePage() {
       </section>
 
       {/* Industries */}
-      <section className="py-20 md:py-28">
+      <section aria-labelledby="industries-heading" className="py-20 md:py-28">
         <div className="container-page">
           <SectionHeading
+            id="industries-heading"
             eyebrow="Industries"
             title="Specialized expertise across 10+ industries"
             description="Domain-trained agents, supervisors and analysts who understand your business from day one."
           />
           <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 mt-12">
             {INDUSTRIES.map((ind, i) => (
-              <motion.div
+              <motion.article
                 key={ind.name}
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.35, delay: (i % 5) * 0.05 }}
                 className="flex flex-col items-center text-center rounded-xl border border-border bg-white p-5 hover:border-primary hover:bg-accent/40 transition-all"
+                aria-label={`${ind.name} BPO services`}
               >
-                <ind.icon className="h-7 w-7 text-primary" />
-                <span className="mt-3 text-sm font-semibold text-ink">{ind.name}</span>
-              </motion.div>
+                <ind.icon className="h-7 w-7 text-primary" aria-hidden="true" />
+                <h3 className="mt-3 text-sm font-semibold text-ink">{ind.name}</h3>
+              </motion.article>
             ))}
           </div>
         </div>
       </section>
 
       {/* Process */}
-      <section className="py-20 md:py-28 bg-[#1D2226] text-white relative overflow-hidden">
+      <section aria-labelledby="process-heading" className="py-20 md:py-28 bg-[#1D2226] text-white relative overflow-hidden">
         <img
           src={globalImg}
           alt=""
-          aria-hidden
+          aria-hidden="true"
           loading="lazy"
           width={1600}
           height={900}
@@ -256,12 +264,12 @@ function HomePage() {
             <span className="inline-flex items-center rounded-full bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white">
               Our Process
             </span>
-            <h2 className="text-3xl md:text-4xl font-bold">From discovery to optimization in weeks, not quarters</h2>
+            <h2 id="process-heading" className="text-3xl md:text-4xl font-bold">From discovery to optimization in weeks, not quarters</h2>
             <p className="text-white/70 text-lg">A proven four-step engagement model that de-risks every transition.</p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4 mt-12">
             {PROCESS.map((p, i) => (
-              <motion.div
+              <motion.article
                 key={p.step}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -269,10 +277,10 @@ function HomePage() {
                 transition={{ duration: 0.4, delay: i * 0.1 }}
                 className="rounded-xl bg-white/5 backdrop-blur-sm border border-white/10 p-6 hover:bg-white/10 transition-colors"
               >
-                <div className="text-primary text-3xl font-bold">{p.step}</div>
+                <div className="text-primary text-3xl font-bold" aria-hidden="true">{p.step}</div>
                 <h3 className="mt-3 text-lg font-bold">{p.title}</h3>
                 <p className="mt-2 text-sm text-white/70 leading-relaxed">{p.text}</p>
-              </motion.div>
+              </motion.article>
             ))}
           </div>
         </div>
@@ -308,21 +316,21 @@ function HomePage() {
       </section>
 
       {/* Partners */}
-      <section className="py-16 border-y border-border bg-white">
+      <section aria-label="Trusted enterprise clients and partners" className="py-16 border-y border-border bg-white">
         <div className="container-page">
           <p className="text-center text-xs font-semibold uppercase tracking-[0.2em] text-ink-muted mb-8">
             Trusted by leading enterprises worldwide
           </p>
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-6 items-center">
+          <ul className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-6 items-center" role="list">
             {PARTNERS.map((p) => (
-              <div
+              <li
                 key={p}
                 className="text-center text-ink-muted/60 font-bold text-lg hover:text-primary transition-colors"
               >
                 {p}
-              </div>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
