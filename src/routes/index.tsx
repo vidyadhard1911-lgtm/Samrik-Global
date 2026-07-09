@@ -204,7 +204,7 @@ function HomePage() {
                 <Link
                   to="/services"
                   className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary opacity-0 group-hover:opacity-100 transition-opacity"
-                  aria-label={`Learn more about ${s.title}`}
+                  aria-label={`Learn more about our ${s.title} services — view full details on our Services page`}
                 >
                   Learn more <HiOutlineArrowRight className="h-3.5 w-3.5" />
                 </Link>
