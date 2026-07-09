@@ -168,6 +168,7 @@ function CareersPage() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a
                 href="#open-roles"
+                aria-label="View open job positions at Samrik Solutions"
                 className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-primary px-6 text-sm font-semibold text-primary-foreground shadow-[var(--shadow-elegant)] hover:bg-[var(--primary-hover)] transition-all duration-300"
               >
                 View Open Roles
@@ -177,6 +178,7 @@ function CareersPage() {
                 href={APPLY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Apply now for a job at Samrik Solutions — opens application form"
                 className="inline-flex h-11 items-center justify-center rounded-md border border-border bg-white px-6 text-sm font-semibold text-ink hover:bg-surface hover:border-primary/30 transition-all duration-200"
               >
                 Apply Now
@@ -292,6 +294,7 @@ function CareersPage() {
               href={APPLY_URL}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Send Samrik Solutions an open job application — opens application form"
               className="font-semibold text-primary hover:text-[var(--primary-hover)] transition-colors duration-300"
             >
               Send us an open application
@@ -336,6 +339,7 @@ function CareersPage() {
               href={APPLY_URL}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Apply now and start your career at Samrik Solutions — opens application form"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-primary px-8 text-sm font-semibold text-primary-foreground shadow-[var(--shadow-elegant)] hover:bg-[var(--primary-hover)] hover:shadow-lg transition-all duration-300"
             >
               Apply Now

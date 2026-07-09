@@ -10,7 +10,7 @@ export function Footer() {
     <footer className="bg-[#1D2226] text-white/80 mt-24">
       <div className="container-page py-16 grid gap-12 lg:grid-cols-12">
         <div className="lg:col-span-4 space-y-5">
-          <Link to="/" className="flex items-center gap-2.5">
+          <Link to="/" aria-label="Samrik Solutions — go to homepage" className="flex items-center gap-2.5">
             <span className="flex h-10 w-10 items-center justify-center rounded-md bg-primary text-primary-foreground font-bold">
               S
             </span>
@@ -22,10 +22,10 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-3 pt-2">
             {[
-              { href: COMPANY.social.linkedin, icon: FaLinkedinIn, label: "LinkedIn" },
-              { href: COMPANY.social.facebook, icon: FaFacebookF, label: "Facebook" },
-              { href: COMPANY.social.x, icon: FaXTwitter, label: "X" },
-              { href: COMPANY.social.instagram, icon: FaInstagram, label: "Instagram" },
+              { href: COMPANY.social.linkedin, icon: FaLinkedinIn, label: "Samrik Solutions on LinkedIn" },
+              { href: COMPANY.social.facebook, icon: FaFacebookF, label: "Samrik Solutions on Facebook" },
+              { href: COMPANY.social.x, icon: FaXTwitter, label: "Samrik Solutions on X (Twitter)" },
+              { href: COMPANY.social.instagram, icon: FaInstagram, label: "Samrik Solutions on Instagram" },
             ].map(({ href, icon: Icon, label }) => (
               <a
                 key={label}

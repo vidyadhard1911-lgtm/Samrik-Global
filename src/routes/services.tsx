@@ -95,6 +95,7 @@ function ServicesPage() {
           <div className="mt-10 text-center">
             <Link
               to="/contact"
+              aria-label="Discuss your BPO outsourcing requirement with Samrik Solutions"
               className="inline-flex h-12 items-center gap-2 rounded-md bg-primary px-7 text-sm font-semibold text-primary-foreground hover:bg-[var(--primary-hover)]"
             >
               Discuss your requirement <HiOutlineArrowRight className="h-4 w-4" />

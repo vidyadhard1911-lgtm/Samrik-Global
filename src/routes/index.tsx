@@ -82,6 +82,7 @@ function HomePage() {
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
                 to="/contact"
+                aria-label="Request a BPO outsourcing quote from Samrik Solutions"
                 className="inline-flex h-12 items-center gap-2 rounded-md bg-primary px-6 text-sm font-semibold text-primary-foreground shadow-[var(--shadow-elegant)] hover:bg-[var(--primary-hover)] transition-all"
               >
                 Request a Quote
@@ -89,6 +90,7 @@ function HomePage() {
               </Link>
               <Link
                 to="/services"
+                aria-label="Explore all BPO services offered by Samrik Solutions"
                 className="inline-flex h-12 items-center rounded-md border border-border bg-white px-6 text-sm font-semibold text-ink hover:bg-surface transition-colors"
               >
                 Explore Services
@@ -352,12 +354,14 @@ function HomePage() {
               <div className="flex flex-wrap gap-3">
                 <Link
                   to="/contact"
+                  aria-label="Request a tailored BPO outsourcing proposal from Samrik Solutions"
                   className="inline-flex h-12 items-center rounded-md bg-white px-6 text-sm font-semibold text-primary hover:bg-white/90"
                 >
                   Request a Quote
                 </Link>
                 <a
                   href={COMPANY.phoneHref}
+                  aria-label={`Call Samrik Solutions at ${COMPANY.phone}`}
                   className="inline-flex h-12 items-center rounded-md border border-white/30 px-6 text-sm font-semibold text-white hover:bg-white/10"
                 >
                   {COMPANY.phone}

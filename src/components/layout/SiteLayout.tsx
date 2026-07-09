@@ -18,14 +18,14 @@ export function SiteLayout({ children }: { children: ReactNode }) {
           href={`https://wa.me/919392207839`}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Chat on WhatsApp"
+          aria-label="Chat with Samrik Solutions on WhatsApp"
           className="flex h-12 w-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg hover:scale-110 transition-transform"
         >
           <FaWhatsapp className="h-6 w-6" />
         </a>
         <a
           href={COMPANY.phoneHref}
-          aria-label="Call us"
+          aria-label={`Call Samrik Solutions at ${COMPANY.phone}`}
           className="flex h-12 w-12 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg hover:scale-110 transition-transform"
         >
           <HiOutlinePhone className="h-5 w-5" />
