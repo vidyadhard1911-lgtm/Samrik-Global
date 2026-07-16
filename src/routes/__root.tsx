@@ -97,7 +97,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@type": "Organization",
           name: COMPANY.name,
           url: "https://samrik.co.in",
-          logo: "https://samrik.co.in/logo.png",
+          logo: "https://samrik.co.in/Logo.svg",
           description: COMPANY.description,
           telephone: COMPANY.phone,
           email: COMPANY.email,

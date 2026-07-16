@@ -3,6 +3,7 @@ import { FaLinkedinIn, FaFacebookF, FaXTwitter, FaInstagram } from "react-icons/
 import { HiOutlinePhone, HiOutlineEnvelope, HiOutlineMapPin, HiOutlineClock } from "react-icons/hi2";
 import { COMPANY } from "@/constants/company";
 import { NAV, SERVICES, INDUSTRIES } from "@/constants/site";
+import logoHorizontalSrc from "@/assets/LogoWithTitle.svg";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -10,11 +11,14 @@ export function Footer() {
     <footer className="bg-[#1D2226] text-white/80 mt-24">
       <div className="container-page py-16 grid gap-12 lg:grid-cols-12">
         <div className="lg:col-span-4 space-y-5">
-          <Link to="/" aria-label="Samrik Solutions — go to homepage" className="flex items-center gap-2.5">
-            <span className="flex h-10 w-10 items-center justify-center rounded-md bg-primary text-primary-foreground font-bold">
-              S
-            </span>
-            <span className="text-white text-lg font-bold">Samrik Solutions</span>
+          <Link to="/" aria-label="Samrik Solutions — go to homepage" className="inline-flex items-center">
+            <img
+              src={logoHorizontalSrc}
+              alt="Samrik Solutions Logo"
+              width={520}
+              height={130}
+              className="h-28 w-auto max-w-[400px] object-contain brightness-0 invert"
+            />
           </Link>
           <p className="text-sm leading-relaxed max-w-sm">
             An international BPO partner delivering customer experience, healthcare,

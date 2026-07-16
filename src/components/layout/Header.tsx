@@ -4,6 +4,7 @@ import { HiOutlineBars3, HiOutlineXMark, HiOutlinePhone } from "react-icons/hi2"
 import { NAV } from "@/constants/site";
 import { COMPANY } from "@/constants/company";
 import { cn } from "@/lib/utils";
+import logoHorizontalSrc from "@/assets/LogoWithTitle.svg";
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -30,12 +31,15 @@ export function Header() {
           : "bg-white border-b border-transparent",
       )}
     >
-      <div className="container-page flex h-16 items-center justify-between gap-6 md:h-20">
-        <Link to="/" className="flex items-center gap-2.5 group" aria-label={COMPANY.name}>
-          <span className="flex h-9 w-9 items-center justify-center rounded-md bg-primary text-primary-foreground font-bold text-sm shadow-[var(--shadow-elegant)] transition-transform group-hover:scale-105">
-            S
-          </span>
-          <span className="text-[15px] font-bold text-neutral-900">Samrik Solutions</span>
+      <div className="container-page flex h-24 items-center justify-between gap-6 md:h-28">
+        <Link to="/" className="flex items-center group" aria-label={COMPANY.name}>
+          <img
+            src={logoHorizontalSrc}
+            alt="Samrik Solutions Private Limited Logo"
+            width={520}
+            height={130}
+            className="h-28 w-auto max-w-[400px] sm:max-w-[520px] object-contain transition-transform group-hover:scale-105"
+          />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-1">
