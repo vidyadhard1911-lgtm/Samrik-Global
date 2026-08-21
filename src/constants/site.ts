@@ -80,10 +80,10 @@ export const INDUSTRIES: Industry[] = [
 ];
 
 export const STATS = [
-  { value: "30+", label: "Industries Served" },
-  { value: "12K+", label: "Active Agents" },
-  { value: "25+", label: "Global Delivery Centers" },
-  { value: "98%", label: "Client Retention" },
+  { value: "Tailored", label: "BPO Solutions" },
+  { value: "24/7", label: "Operational Support" },
+  { value: "Secure", label: "IT Infrastructure" },
+  { value: "100%", label: "Quality Focus" },
 ];
 
 export const NAV = [
